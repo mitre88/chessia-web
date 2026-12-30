@@ -22,7 +22,7 @@ for src, name in dict(inicio="home", rivales="rivals", victoria="victory", ajust
 
 # Details, cut straight from the same screenshots
 webp(Image.open(SHOTS / "partida.png").convert("RGB").crop((15, 823, 1191, 1999)), "detail-board", 86)
-webp(Image.open(SHOTS / "jaque.png").convert("RGB").crop((0, 356, 1206, 1130)), "detail-bubble", 86)
+webp(Image.open(APP / "AppStoreAssets/raw/en-borde/iphone-17-pro/jaque.png").convert("RGB").crop((0, 356, 1206, 1130)), "detail-check", 86)
 webp(Image.open(SHOTS / "entrenador.png").convert("RGB").crop((0, 356, 1206, 876)), "detail-tip", 86)
 webp(Image.open(SHOTS / "rivales-nube.png").convert("RGB").crop((0, 636, 1206, 2470)).resize((960, 1460), Image.LANCZOS), "detail-cloud", 84)
 

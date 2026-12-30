@@ -63,7 +63,7 @@ const en = {
     talkTitle: "It has opinions, too.",
     talk: "Your rival comments on the game in short speech bubbles while you play.",
     boardAlt: "Close view of the ChessIA board with a knight selected on c3 and its legal squares marked in gold",
-    bubbleAlt: "A rival in ChessIA says: Good move. But watch what I do next.",
+    bubbleAlt: "A rival in ChessIA says: A check? Bold. Very bold.",
   },
   games: {
     title: "Get up from the table whenever you like.",
@@ -150,7 +150,7 @@ const es: HomeCopy = {
     talkTitle: "También opina.",
     talk: "Tu rival comenta la partida en globos breves mientras juegas.",
     boardAlt: "Vista cercana del tablero de ChessIA con un caballo seleccionado en c3 y sus casillas legales marcadas en dorado",
-    bubbleAlt: "Un rival de ChessIA dice, en inglés: buena jugada, pero mira lo que hago ahora",
+    bubbleAlt: "Un rival de ChessIA dice, en inglés: ¿un jaque? Atrevido. Muy atrevido.",
   },
   games: {
     title: "Levántate de la mesa cuando quieras.",

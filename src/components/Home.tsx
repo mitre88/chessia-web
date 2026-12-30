@@ -122,7 +122,7 @@ export function Home({ lang }: { lang: Lang }) {
             <h3>{t.board.talkTitle}</h3>
             <p className="lead">{t.board.talk}</p>
           </div>
-          <img src="/img/detail-bubble.webp" width={1206} height={774} alt={t.board.bubbleAlt} loading="lazy" decoding="async" />
+          <img src="/img/detail-check.webp" width={1206} height={774} alt={t.board.bubbleAlt} loading="lazy" decoding="async" />
         </div>
         <div className="stand" aria-hidden="true">
           <div className="lineup">
