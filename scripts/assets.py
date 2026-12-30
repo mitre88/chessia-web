@@ -9,22 +9,23 @@ from PIL import Image, ImageFilter, ImageDraw
 APP = pathlib.Path(sys.argv[1])
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "img"
-SHOTS = APP / "AppStoreAssets/raw/en/iphone-17-pro"
+SHOTS = APP / "AppStoreAssets/raw/en-borde/iphone-17-pro"
 SETS = APP / "ChessIA/Resources/Assets.xcassets"
 OUT.mkdir(parents=True, exist_ok=True)
 
 def webp(im, name, q=84):
     im.save(OUT / f"{name}.webp", quality=q, method=6)
 
+# /img is cached for a day: give a file a new name when its picture changes
 for src, name in dict(inicio="home", rivales="rivals", victoria="victory", ajustes="settings").items():
     im = Image.open(SHOTS / f"{src}.png").convert("RGB")
-    webp(im.resize((720, round(720 * im.height / im.width)), Image.LANCZOS), f"screen-{name}")
+    webp(im.resize((720, round(720 * im.height / im.width)), Image.LANCZOS), f"screen-{name}-2")
 
 # Details, cut straight from the same screenshots
-webp(Image.open(SHOTS / "partida.png").convert("RGB").crop((15, 823, 1191, 1999)), "detail-board", 86)
-webp(Image.open(APP / "AppStoreAssets/raw/en-borde/iphone-17-pro/jaque.png").convert("RGB").crop((0, 356, 1206, 1130)), "detail-check", 86)
-webp(Image.open(SHOTS / "entrenador.png").convert("RGB").crop((0, 356, 1206, 876)), "detail-tip", 86)
-webp(Image.open(SHOTS / "rivales-nube.png").convert("RGB").crop((0, 636, 1206, 2470)).resize((960, 1460), Image.LANCZOS), "detail-cloud", 84)
+webp(Image.open(SHOTS / "partida.png").convert("RGB").crop((15, 823, 1191, 1999)), "detail-board-2", 86)
+webp(Image.open(SHOTS / "jaque.png").convert("RGB").crop((0, 356, 1206, 1130)), "detail-check", 86)
+webp(Image.open(SHOTS / "entrenador.png").convert("RGB").crop((0, 356, 1206, 876)), "detail-tip-2", 86)
+webp(Image.open(SHOTS / "rivales-nube.png").convert("RGB").crop((0, 636, 1206, 2470)).resize((960, 1460), Image.LANCZOS), "detail-cloud-2", 84)
 
 for piece in "king queen rook bishop knight pawn".split():
     for color in ("white", "black"):

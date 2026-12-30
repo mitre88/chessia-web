@@ -44,7 +44,7 @@ export function Home({ lang }: { lang: Lang }) {
         <div className="device-art">
           <Phone shot="rivals" alt={t.device.phoneAlt} />
           <figure className="tip">
-            <img src="/img/detail-tip.webp" width={1206} height={520} alt={t.device.tipAlt} loading="lazy" decoding="async" />
+            <img src="/img/detail-tip-2.webp" width={1206} height={520} alt={t.device.tipAlt} loading="lazy" decoding="async" />
             <figcaption>{t.device.tipCaption}</figcaption>
           </figure>
         </div>
@@ -81,7 +81,7 @@ export function Home({ lang }: { lang: Lang }) {
               </li>
             ))}
           </ul>
-          <img className="cloud-shot" src="/img/detail-cloud.webp" width={960} height={1460} alt={t.cloud.shotAlt} loading="lazy" decoding="async" />
+          <img className="cloud-shot" src="/img/detail-cloud-2.webp" width={960} height={1460} alt={t.cloud.shotAlt} loading="lazy" decoding="async" />
           <div className="key">
             <h3>{t.cloud.keyTitle}</h3>
             <ol>
@@ -103,7 +103,7 @@ export function Home({ lang }: { lang: Lang }) {
 
       <section className="wood" id="board">
         <div className="wood-board">
-          <img src="/img/detail-board.webp" width={1176} height={1176} alt={t.board.boardAlt} loading="lazy" decoding="async" />
+          <img src="/img/detail-board-2.webp" width={1176} height={1176} alt={t.board.boardAlt} loading="lazy" decoding="async" />
         </div>
         <div className="wood-text">
           <h2>{t.board.title}</h2>
