@@ -221,10 +221,8 @@
 .score-game { flex-basis: 100%; color: var(--color-silver); font-size: 0.9375rem; }
 .score-moves { display: flex; gap: 0.35rem; }
 .score button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
+  height: 44px;
+  line-height: 44px;
   white-space: nowrap;
   padding: 0 0.7rem;
   border-radius: 8px;
@@ -236,7 +234,7 @@
 }
 .score button:hover { background: rgb(255 255 255 / 0.09); color: var(--color-cream); }
 .score button[aria-pressed="true"] { background: rgb(201 168 76 / 0.2); color: var(--color-gold); }
-.score .score-replay { min-width: 6.5rem; border: 1px solid var(--color-gold-dim); color: var(--color-gold); }
+.score .score-replay { min-width: 6.5rem; line-height: 42px; border: 1px solid var(--color-gold-dim); color: var(--color-gold); }
 
 @media (min-width: 48rem) {
   .board-scene { width: 124%; margin-left: -14%; }
@@ -250,6 +248,12 @@
   .board { grid-area: 2 / 1; margin-top: calc(var(--u) * -5.5); }
   .board-scene { width: calc(var(--u) * 88); margin-left: max(16vw, calc(100vw - var(--u) * 86)); }
   .score { position: absolute; left: 0; bottom: 0.5rem; padding-bottom: 1rem; max-width: 27rem; }
+}
+
+@media (min-width: 62rem) and (max-width: 74.99rem) {
+  .hero { padding-bottom: 5rem; }
+  .board-scene { width: calc(var(--u) * 80); margin-left: 25vw; }
+  .score { bottom: -4rem; }
 }
 
 /* Device frame */
@@ -307,7 +311,7 @@
 }
 .plate-model { font-family: var(--font-display); font-size: clamp(2.2rem, 4.4vw, 3.9rem); line-height: 1.1; color: var(--color-maple); }
 .plate-name { color: var(--color-parchment); font-size: 1.0625rem; }
-.cloud-shot { width: 100%; max-width: 27rem; height: auto; margin-inline: auto; border-radius: 1.75rem; box-shadow: 0 34px 70px -10px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(230 209 179 / 0.14); }
+.cloud-shot { width: min(100%, 27rem); height: auto; margin-inline: auto; border-radius: 1.75rem; box-shadow: 0 34px 70px -10px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(230 209 179 / 0.14); }
 .key ol { margin-top: 1rem; list-style: decimal; padding-left: 1.4rem; }
 .key li { padding: 0.3rem 0 0.3rem 0.4rem; }
 .key li::marker { color: var(--color-gold); font-family: var(--font-display); font-size: 1.2em; }
@@ -404,7 +408,7 @@
 .doc-head .lead { margin-top: 1.5rem; max-width: 46rem; }
 .support-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; }
 .support-head > div { padding-bottom: 2.25rem; }
-.support-head img { width: clamp(7rem, 18vw, 15rem); height: auto; margin: 0 -0.5rem -0.6rem 0; flex: none; }
+.support-head img { --k: clamp(7rem, 18vw, 15rem); width: var(--k); height: auto; margin: 0 -0.5rem calc(var(--k) * -0.045) 0; flex: none; }
 .doc section { display: grid; gap: 1rem 3rem; padding-block: 2.25rem; border-top: 1px solid var(--line); scroll-margin-top: 5rem; }
 .doc-body { margin-top: 3rem; }
 .contact + .doc-body { margin-top: 0; }
